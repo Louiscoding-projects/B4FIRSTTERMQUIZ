@@ -1,0 +1,14 @@
+/* Results screen: stars, score, words to review. */
+
+.results { text-align: center; }
+.stars { font-size: 44px; }
+.results-message { margin: 8px 0 12px; }
+.word-list {
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  padding: 12px;
+  margin: 12px 0;
+  text-align: left;
+}
+.word-list div { padding: 3px 0; }

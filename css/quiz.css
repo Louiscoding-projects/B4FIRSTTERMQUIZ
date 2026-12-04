@@ -1,0 +1,61 @@
+/* Quiz screen: header, answers, text input, feedback panel. */
+
+/* Header: quit button, progress bar, counter, timer */
+.quiz-header { display: flex; gap: 12px; align-items: center; margin-bottom: 24px; }
+.quit { background: none; border: 0; font-size: 24px; color: var(--muted); cursor: pointer; }
+.progress { height: 14px; background: var(--border); border-radius: 9px; flex: 1; overflow: hidden; }
+.progress i { display: block; height: 100%; width: 0; background: var(--green); transition: width .3s; }
+.timer { min-width: 58px; text-align: right; }
+.timer.low { color: var(--red); }
+
+/* Speaker button */
+.speak {
+  background: var(--blue);
+  color: #fff;
+  border: 0;
+  border-radius: 12px;
+  padding: 6px 12px;
+  font-size: 18px;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+/* Multiple-choice answers */
+.option {
+  display: block;
+  width: 100%;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-bottom-width: 4px;
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 10px;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.option.selected { border-color: var(--blue); background: rgba(28, 176, 246, .12); }
+.option-row { display: flex; gap: 8px; align-items: flex-start; }
+.option-row .option { flex: 1; }
+.option-row .speak { margin: 0 0 10px; padding: 12px; }
+
+/* Typed answers */
+input.answer-input {
+  width: 100%;
+  font: inherit;
+  font-size: 20px;
+  padding: 14px;
+  border-radius: 14px;
+  border: 2px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+}
+
+/* Feedback after pressing Check */
+.feedback { margin-top: 20px; border-radius: 16px; padding: 14px; }
+.feedback.correct { background: var(--correct-bg); }
+.feedback.wrong { background: var(--wrong-bg); }
+.feedback b { display: block; font-size: 18px; margin-bottom: 4px; }
