@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bundle the project into one self-contained HTML file: dist/basic4-french.html
+"""Bundle the project into one self-contained HTML file: dist/index.html
 
 Usage: python3 build.py
 Inlines every stylesheet, script and audio clip listed by index.html.
@@ -9,7 +9,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-OUTPUT = ROOT / "dist" / "basic4-french.html"
+OUTPUT = ROOT / "dist" / "index.html"
 
 
 def read(path):

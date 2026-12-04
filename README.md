@@ -3,7 +3,8 @@
 A browser quiz for French, First Term, Weeks 1–12. No dependencies, no server.
 
 - **Develop:** open `index.html` in a browser.
-- **Share:** run `python3 build.py`, then send `dist/basic4-french.html` (one file, audio included).
+- **Deploy to Netlify:** connect the repository; `netlify.toml` builds and publishes `dist/index.html` with the audio embedded.
+- **Share:** run `python3 build.py`, then send `dist/index.html` (one file, audio included).
 
 ## Where do I go to…
 
@@ -33,8 +34,9 @@ js/data/            lesson registry, 12 week files, audio manifest
 js/core/            logic: utils, storage, audio, quiz-builder
 js/screens/         home, quiz, results
 js/main.js          start-up
-audio/week-01..03/  recordings (weeks 4–12 use the browser voice)
+audio/week-01..04/  recordings
 build.py            single-file bundler
+netlify.toml        builds and publishes the self-contained site on Netlify
 ```
 
 ## How it runs

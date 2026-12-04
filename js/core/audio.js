@@ -11,7 +11,9 @@ function speak(text) {
   try {
     player.pause();
     player.src = file;
-    player.play().catch(() => {});
+    player.play().catch(error => {
+      if (error.name !== "AbortError") speakWithBrowserVoice(text);
+    });
   } catch (e) {}
 }
 
