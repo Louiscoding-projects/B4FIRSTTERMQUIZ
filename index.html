@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Basic 4 French – Duo Quiz</title>
+
+  <!-- Styles: order matters (base first) -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/quiz.css">
+  <link rel="stylesheet" href="css/results.css">
+</head>
+<body>
+  <div class="app" id="app"></div>
+
+  <!-- Scripts: order matters. Plain scripts (not modules) so the app opens straight from disk. -->
+  <!-- 1. Settings -->
+  <script src="js/config.js"></script>
+  <!-- 2. Content -->
+  <script src="js/data/lessons.js"></script>
+  <script src="js/data/week-01.js"></script>
+  <script src="js/data/week-02.js"></script>
+  <script src="js/data/week-03.js"></script>
+  <script src="js/data/week-04.js"></script>
+  <script src="js/data/week-05.js"></script>
+  <script src="js/data/week-06.js"></script>
+  <script src="js/data/week-07.js"></script>
+  <script src="js/data/week-08.js"></script>
+  <script src="js/data/week-09.js"></script>
+  <script src="js/data/week-10.js"></script>
+  <script src="js/data/week-11.js"></script>
+  <script src="js/data/week-12.js"></script>
+  <script src="js/data/audio-manifest.js"></script>
+  <!-- 3. Logic (no screen drawing) -->
+  <script src="js/core/utils.js"></script>
+  <script src="js/core/storage.js"></script>
+  <script src="js/core/audio.js"></script>
+  <script src="js/core/quiz-builder.js"></script>
+  <!-- 4. Screens -->
+  <script src="js/screens/home.js"></script>
+  <script src="js/screens/quiz.js"></script>
+  <script src="js/screens/results.js"></script>
+  <!-- 5. Start -->
+  <script src="js/main.js"></script>
+</body>
+</html>
